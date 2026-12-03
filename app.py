@@ -1,7 +1,7 @@
 import streamlit as st
 from relu_deep.predict import predict
 
-st.title("Iris Species Predictor")
+st.title("Iris Species Predictor 2")
 st.write("Enter the flower measurements in centimeters to predict the Iris species.")
 
 sepal_length = st.number_input("Sepal length (cm)", min_value=0.0, value=5.1, step=0.1)
